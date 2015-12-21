@@ -25,10 +25,8 @@ Inclusion de la définition ```datagen``` du module dans le ```pom.xml``` du pro
 ```
 
 ### Configuration SQL
-Il ne faut pas oublier de mettre les grants sur les tables de configuration : 
-{noformat}
+Il ne faut pas oublier de mettre les grants sur les tables de configuration : <br/>
 grant select, insert, delete, update, references on AP_DATA_AUDIT to ...
-{noformat}
 
 ### Configuration client
 Déclaration de la dépendance dans le ```pom.xml``` du projet
